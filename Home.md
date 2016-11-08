@@ -1,6 +1,6 @@
 Welcome to the phaidra-importer wiki!
 
 
-[seite 2](jjuiojoiu)
+[[design]]
 
 [service seite](http://phaidraservice.univie.ac.at/)
